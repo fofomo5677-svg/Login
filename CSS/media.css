@@ -1,0 +1,9 @@
+@media (min-width: 768px) {
+  .nav-details {
+    display: flex !important;
+    justify-content: space-between;
+}
+  .w-fit {
+    width: fit-content;
+  }
+}

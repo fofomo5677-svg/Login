@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- *Google Fonts* -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&display=swap"
+        rel="stylesheet">
+    <!-- *BooStrap CSS* -->
+    <link rel="stylesheet" href="CSS/bootstrap.min.css">
+    <!-- *Icon File* -->
+    <link rel="stylesheet" href="CSS/all.min.css">
+    <!-- *media query* -->
+    <link rel="stylesheet" href="CSS/media.css">
+    <!-- *CSS STYLE FILE* -->
+    <link rel="stylesheet" href="CSS/mainPage.css">
+
+    <title>Document</title>
+</head>
+
+<body onload="displayUsername()">
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary fixed-top">
+        <div class="container">
+            <div class="w-fit"> <a class="w-fit text-white d-inline-block text-decoration-none fs-5"
+                    href="index.html">SMART
+                    LOGIN</a></div>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <a
+                        class="w-100 bg-transparent text-white border border-warning rounded-2 btn logout-btn mt-2" id="logout" href="index.html">Logout</a>
+                </ul>
+                </form>
+            </div>
+    </nav>
+
+    <div class="container main-page">
+        <main>
+            <section class="d-flex justify-content-center align-items-center vh-100 say-welcome">
+                <h1 class="text-capitalize">Welcome <span id="usernameSpan"></span> </h1>
+            </section>
+        </main>
+    </div>
+
+
+
+
+
+
+
+    <!-- *BooStrap JS File* -->
+    <script src="JS/bootstrap.bundle.min.js"></script>
+    <!-- * Index JS File* -->
+    <script src="JS/mainPage.js"></script>
+</body>
+
+</html>

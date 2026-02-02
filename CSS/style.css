@@ -1,0 +1,43 @@
+body{
+     font-family: "Titillium Web", sans-serif;
+}
+
+.form-container {
+  padding-block: 80px;
+  padding-inline: 25px;
+  margin-top: 50px !important;
+  background-color: #24353f;
+  box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 1);
+}
+.main-container {
+  background-color: #24353f;
+}
+.form-control {
+  background-color: transparent;
+  color: #fff !important;
+}
+.form-control::placeholder {
+  color: gray;
+}
+.form-control:focus {
+  background-color: transparent;
+  box-shadow: none !important;
+}
+.main-container h1{
+    color: #17a2b8;
+}
+.btn{
+    color: #17a2b8 !important;
+    border:rgba(23, 162, 184, .5);
+    box-shadow: 0 0 0 .2rem rgba(23, 162, 184, .5);
+}
+:not(.btn-check)+.btn:active {
+    background-color: transparent ;
+}
+.btn:hover {
+    color: white !important;
+    background-color: rgba(23, 162, 184, .5);
+}
+p a:hover{
+ text-decoration: underline !important;
+}

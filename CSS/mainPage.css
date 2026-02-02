@@ -1,0 +1,21 @@
+body{
+    background-color: #24353f;
+     font-family: "Titillium Web", sans-serif;
+}
+.navbar{
+    background-color: #24353f !important;
+box-shadow: 0px 20px 15px rgba(0, 0, 0, 0.3);
+
+}
+.fa-bars{
+    color: gray;
+}
+.logout-btn:hover{
+ background-color: rgba(255, 217, 0, 0.732) !important;
+}
+.say-welcome h1{
+    box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 1);
+    padding-block: 70px;
+    padding-inline: 200px;
+    color:#17a2b8;
+}

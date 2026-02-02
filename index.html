@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- *Google Fonts* -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&display=swap"
+        rel="stylesheet">
+    <!-- *BooStrap CSS* -->
+    <link rel="stylesheet" href="CSS/bootstrap.min.css">
+    <!-- *CSS STYLE FILE* -->
+    <link rel="stylesheet" href="CSS/style.css">
+    <title>Login</title>
+</head>
+
+<body>
+    <section>
+        <main>
+            <div class=" main-container vh-100 p-1">
+                <div class="form-container w-50 mx-auto rounded-2 ">
+                    <h1 class="text-center pb-1">Smart Login System</h1>
+                    <form>
+                        <div class="mb-4">
+                            <input type="email" class="form-control" id="emailInputId"
+                                placeholder="Enter your email">
+                        </div>
+                        <div class="mb-4">
+                            <input type="password" class="form-control" id="passwordInputId"
+                                placeholder="Enter your password">
+                        </div>
+                        <p class="text-center fs-5 text-danger d-none" id="incorrect">incorrect email or password</p>
+                        <a id="buttonLogin" type="button" class="btn btn-signin btn-outline-primary w-100">Primary</a>
+                    </form>
+                    <p class="text-white pt-4 text-center h5">Don’t have an account?<a href="signin.html"
+                            class="text-decoration-none text-white">Sign Up</a></p>
+                </div>
+            </div>
+        </main>
+    </section>
+
+
+    <!-- *BooStrap JS File* -->
+    <script src="JS/bootstrap.bundle.min.js"></script>
+    <!-- * Index JS File* -->
+    <script src="JS/index.js"></script>
+</body>
+
+</html>
